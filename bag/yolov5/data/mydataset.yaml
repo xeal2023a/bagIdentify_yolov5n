@@ -1,0 +1,6 @@
+  path: ../mydatasets
+  train: images/train
+  val: images/valid
+
+  nc: 1  # 你的类别数量
+  names: ['schoolbag']

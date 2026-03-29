@@ -1,0 +1,12 @@
+package.xml
+setup.py
+../../build/bag_identify/bag_identify.egg-info/PKG-INFO
+../../build/bag_identify/bag_identify.egg-info/SOURCES.txt
+../../build/bag_identify/bag_identify.egg-info/dependency_links.txt
+../../build/bag_identify/bag_identify.egg-info/entry_points.txt
+../../build/bag_identify/bag_identify.egg-info/requires.txt
+../../build/bag_identify/bag_identify.egg-info/top_level.txt
+../../build/bag_identify/bag_identify.egg-info/zip-safe
+bag_identify/__init__.py
+bag_identify/bag_identify_node.py
+resource/bag_identify

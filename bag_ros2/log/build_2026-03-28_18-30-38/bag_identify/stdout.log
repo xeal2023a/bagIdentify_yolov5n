@@ -1,0 +1,20 @@
+running egg_info
+writing ../../build/bag_identify/bag_identify.egg-info/PKG-INFO
+writing dependency_links to ../../build/bag_identify/bag_identify.egg-info/dependency_links.txt
+writing entry points to ../../build/bag_identify/bag_identify.egg-info/entry_points.txt
+writing requirements to ../../build/bag_identify/bag_identify.egg-info/requires.txt
+writing top-level names to ../../build/bag_identify/bag_identify.egg-info/top_level.txt
+reading manifest file '../../build/bag_identify/bag_identify.egg-info/SOURCES.txt'
+writing manifest file '../../build/bag_identify/bag_identify.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+copying resource/bag_identify -> /home/zhongxiaye/bag_ros2/install/bag_identify/share/ament_index/resource_index/packages
+copying package.xml -> /home/zhongxiaye/bag_ros2/install/bag_identify/share/bag_identify
+running install_egg_info
+Copying ../../build/bag_identify/bag_identify.egg-info to /home/zhongxiaye/bag_ros2/install/bag_identify/lib/python3.10/site-packages/bag_identify-0.0.0-py3.10.egg-info
+running install_scripts
+Installing bag_identify_node script to ../install/bag_identify/lib/bag_identify
+writing list of installed files to '/home/zhongxiaye/bag_ros2/build/bag_identify/install.log'

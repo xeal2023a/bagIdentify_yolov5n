@@ -1,0 +1,12 @@
+source;share/bag_identify/hook/path.ps1
+source;share/bag_identify/hook/path.dsv
+source;share/bag_identify/hook/path.sh
+source;share/bag_identify/hook/pythonpath.ps1
+source;share/bag_identify/hook/pythonpath.dsv
+source;share/bag_identify/hook/pythonpath.sh
+source;share/bag_identify/hook/pythonscriptspath.ps1
+source;share/bag_identify/hook/pythonscriptspath.dsv
+source;share/bag_identify/hook/pythonscriptspath.sh
+source;share/bag_identify/hook/ament_prefix_path.ps1
+source;share/bag_identify/hook/ament_prefix_path.dsv
+source;share/bag_identify/hook/ament_prefix_path.sh

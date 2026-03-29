@@ -1,0 +1,3 @@
+[console_scripts]
+bag_identify_node = bag_identify.bag_identify_node:main
+

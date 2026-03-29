@@ -1,0 +1,22 @@
+running egg_info
+writing ../../build/bag_identify/bag_identify.egg-info/PKG-INFO
+writing dependency_links to ../../build/bag_identify/bag_identify.egg-info/dependency_links.txt
+writing entry points to ../../build/bag_identify/bag_identify.egg-info/entry_points.txt
+writing requirements to ../../build/bag_identify/bag_identify.egg-info/requires.txt
+writing top-level names to ../../build/bag_identify/bag_identify.egg-info/top_level.txt
+reading manifest file '../../build/bag_identify/bag_identify.egg-info/SOURCES.txt'
+writing manifest file '../../build/bag_identify/bag_identify.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+creating /home/zhongxiaye/bag_ros2/install/bag_identify/lib/python3.10/site-packages/bag_identify
+copying /home/zhongxiaye/bag_ros2/build/bag_identify/build/lib/bag_identify/__init__.py -> /home/zhongxiaye/bag_ros2/install/bag_identify/lib/python3.10/site-packages/bag_identify
+copying /home/zhongxiaye/bag_ros2/build/bag_identify/build/lib/bag_identify/bag_identify_node.py -> /home/zhongxiaye/bag_ros2/install/bag_identify/lib/python3.10/site-packages/bag_identify
+byte-compiling /home/zhongxiaye/bag_ros2/install/bag_identify/lib/python3.10/site-packages/bag_identify/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/zhongxiaye/bag_ros2/install/bag_identify/lib/python3.10/site-packages/bag_identify/bag_identify_node.py to bag_identify_node.cpython-310.pyc
+running install_data
+creating /home/zhongxiaye/bag_ros2/install/bag_identify/share/ament_index
+creating /home/zhongxiaye/bag_ros2/install/bag_identify/share/ament_index/resource_index
+creating /home/zhongxiaye/bag_ros2/install/bag_identify/share/ament_index/resource_index/packages
+error: can't copy 'resource/bag_identify': doesn't exist or not a regular file

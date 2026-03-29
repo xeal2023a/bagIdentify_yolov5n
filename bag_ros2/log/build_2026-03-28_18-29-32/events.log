@@ -1,0 +1,74 @@
+[0.000000] (-) TimerEvent: {}
+[0.001368] (bag_identify) JobQueued: {'identifier': 'bag_identify', 'dependencies': OrderedDict()}
+[0.001414] (bag_identify) JobStarted: {'identifier': 'bag_identify'}
+[0.102030] (-) TimerEvent: {}
+[0.206638] (-) TimerEvent: {}
+[0.314285] (-) TimerEvent: {}
+[0.415395] (-) TimerEvent: {}
+[0.519152] (-) TimerEvent: {}
+[0.631436] (-) TimerEvent: {}
+[0.731691] (-) TimerEvent: {}
+[0.833792] (-) TimerEvent: {}
+[0.893102] (bag_identify) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/bag_identify', 'build', '--build-base', '/home/zhongxiaye/bag_ros2/build/bag_identify/build', 'install', '--record', '/home/zhongxiaye/bag_ros2/build/bag_identify/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/zhongxiaye/bag_ros2/src/bag_identify', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'ANTHROPIC_MODEL': 'MiniMax-M2.7', 'CONDA_PROMPT_MODIFIER': '(base)', 'LANGUAGE': 'zh_CN:zh', 'USER': 'zhongxiaye', 'CLAUDE_CODE_ENTRYPOINT': 'cli', 'GIT_EDITOR': 'true', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/zhongxiaye', 'CONDA_SHLVL': '1', 'DESKTOP_SESSION': 'ubuntu', 'ANTHROPIC_DEFAULT_SONNET_MODEL': 'MiniMax-M2.7', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'HOMEBREW_PREFIX': '/home/linuxbrew/.linuxbrew', 'GTK_MODULES': 'gail:atk-bridge', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '2198', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=dc5fda1459e939bc4e7ab0a569c7acec', 'COLORTERM': 'truecolor', '_CE_M': '', '_CONDA_ROOT': '/home/zhongxiaye/miniconda3', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'INFOPATH': '/home/linuxbrew/.linuxbrew/share/info:', 'API_TIMEOUT_MS': '3000000', 'ROS_DISTRO': 'humble', 'LOGNAME': 'zhongxiaye', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'zhongxiaye', 'ANTHROPIC_BASE_URL': 'https://api.minimaxi.com/anthropic', 'TERM': 'xterm-256color', 'OTEL_EXPORTER_OTLP_METRICS_TEMPORALITY_PREFERENCE': 'delta', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_CE_CONDA': '', 'ROS_LOCALHOST_ONLY': '0', 'ANTHROPIC_DEFAULT_OPUS_MODEL': 'MiniMax-M2.7', 'PATH': '/opt/ros/humble/bin:/home/linuxbrew/.linuxbrew/bin:/home/linuxbrew/.linuxbrew/sbin:/home/zhongxiaye/.local/bin:/home/zhongxiaye/miniconda3/bin:/home/zhongxiaye/miniconda3/condabin:/home/zhongxiaye/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/zhongxiaye-virtual-machine:@/tmp/.ICE-unix/2198,unix/zhongxiaye-virtual-machine:/tmp/.ICE-unix/2198', 'HOMEBREW_CELLAR': '/home/linuxbrew/.linuxbrew/Cellar', 'COREPACK_ENABLE_AUTO_PIN': '0', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/c6c84f0c_2afe_4d41_8934_639cbb3cca8d', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'NoDefaultCurrentDirectoryInExePath': '1', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'ANTHROPIC_DEFAULT_HAIKU_MODEL': 'MiniMax-M2.7', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.IE5LM3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.118', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'CONDA_PYTHON_EXE': '/home/zhongxiaye/miniconda3/bin/python', 'SHELL': '/bin/bash', 'ANTHROPIC_AUTH_TOKEN': 'sk-cp-s43iiDq_2Q8mvYN_-Nqd39m6AtVS5ZYIwKGA4XhqoXxbiWxbAQOrWnyyzxm6jXenPukdy3jEWIA20fqcvSQYH_jq3-mJHnQkPH4iXNO-ePkiw8mNTC1gr2A', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CONDA_DEFAULT_ENV': 'base', 'CLAUDECODE': '1', '_CONDA_EXE': '/home/zhongxiaye/miniconda3/bin/conda', 'ANTHROPIC_REASONING_MODEL': 'MiniMax-M2.7', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/zhongxiaye/bag_ros2/build/bag_identify', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/zhongxiaye/miniconda3/bin/conda', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=dc5fda1459e939bc4e7ab0a569c7acec', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC': '1', 'PYTHONPATH': '/home/zhongxiaye/bag_ros2/build/bag_identify/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/zhongxiaye/bag_ros2/install/bag_identify/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'HOMEBREW_REPOSITORY': '/home/linuxbrew/.linuxbrew/Homebrew', 'CONDA_PREFIX': '/home/zhongxiaye/miniconda3', 'COLCON': '1', 'VTE_VERSION': '6800'}, 'shell': False}
+[0.934093] (-) TimerEvent: {}
+[1.034606] (-) TimerEvent: {}
+[1.135529] (-) TimerEvent: {}
+[1.237370] (-) TimerEvent: {}
+[1.276713] (bag_identify) StdoutLine: {'line': b'running egg_info\n'}
+[1.276881] (bag_identify) StdoutLine: {'line': b'creating ../../build/bag_identify/bag_identify.egg-info\n'}
+[1.276943] (bag_identify) StdoutLine: {'line': b'writing ../../build/bag_identify/bag_identify.egg-info/PKG-INFO\n'}
+[1.276999] (bag_identify) StdoutLine: {'line': b'writing dependency_links to ../../build/bag_identify/bag_identify.egg-info/dependency_links.txt\n'}
+[1.277054] (bag_identify) StdoutLine: {'line': b'writing entry points to ../../build/bag_identify/bag_identify.egg-info/entry_points.txt\n'}
+[1.277108] (bag_identify) StdoutLine: {'line': b'writing requirements to ../../build/bag_identify/bag_identify.egg-info/requires.txt\n'}
+[1.277160] (bag_identify) StdoutLine: {'line': b'writing top-level names to ../../build/bag_identify/bag_identify.egg-info/top_level.txt\n'}
+[1.277212] (bag_identify) StdoutLine: {'line': b"writing manifest file '../../build/bag_identify/bag_identify.egg-info/SOURCES.txt'\n"}
+[1.277264] (bag_identify) StdoutLine: {'line': b"reading manifest file '../../build/bag_identify/bag_identify.egg-info/SOURCES.txt'\n"}
+[1.277316] (bag_identify) StdoutLine: {'line': b"writing manifest file '../../build/bag_identify/bag_identify.egg-info/SOURCES.txt'\n"}
+[1.277367] (bag_identify) StdoutLine: {'line': b'running build\n'}
+[1.277418] (bag_identify) StdoutLine: {'line': b'running build_py\n'}
+[1.277470] (bag_identify) StdoutLine: {'line': b'creating /home/zhongxiaye/bag_ros2/build/bag_identify/build\n'}
+[1.277521] (bag_identify) StdoutLine: {'line': b'creating /home/zhongxiaye/bag_ros2/build/bag_identify/build/lib\n'}
+[1.277657] (bag_identify) StdoutLine: {'line': b'creating /home/zhongxiaye/bag_ros2/build/bag_identify/build/lib/bag_identify\n'}
+[1.277714] (bag_identify) StdoutLine: {'line': b'copying bag_identify/__init__.py -> /home/zhongxiaye/bag_ros2/build/bag_identify/build/lib/bag_identify\n'}
+[1.277767] (bag_identify) StdoutLine: {'line': b'copying bag_identify/bag_identify_node.py -> /home/zhongxiaye/bag_ros2/build/bag_identify/build/lib/bag_identify\n'}
+[1.277819] (bag_identify) StdoutLine: {'line': b'running install\n'}
+[1.277877] (bag_identify) StderrLine: {'line': b'Traceback (most recent call last):\n'}
+[1.277946] (bag_identify) StderrLine: {'line': b'  File "/usr/lib/python3.10/distutils/util.py", line 206, in subst_vars\n'}
+[1.278867] (bag_identify) StderrLine: {'line': b"    return re.sub(r'\\$([a-zA-Z_][a-zA-Z_0-9]*)', _subst, s)\n"}
+[1.279011] (bag_identify) StderrLine: {'line': b'  File "/usr/lib/python3.10/re.py", line 209, in sub\n'}
+[1.279244] (bag_identify) StderrLine: {'line': b'    return _compile(pattern, flags).sub(repl, string, count)\n'}
+[1.279404] (bag_identify) StderrLine: {'line': b'  File "/usr/lib/python3.10/distutils/util.py", line 203, in _subst\n'}
+[1.279519] (bag_identify) StderrLine: {'line': b'    return os.environ[var_name]\n'}
+[1.279652] (bag_identify) StderrLine: {'line': b'  File "/usr/lib/python3.10/os.py", line 680, in __getitem__\n'}
+[1.281441] (bag_identify) StderrLine: {'line': b'    raise KeyError(key) from None\n'}
+[1.281554] (bag_identify) StderrLine: {'line': b"KeyError: 'env'\n"}
+[1.281620] (bag_identify) StderrLine: {'line': b'\n'}
+[1.281677] (bag_identify) StderrLine: {'line': b'During handling of the above exception, another exception occurred:\n'}
+[1.281732] (bag_identify) StderrLine: {'line': b'\n'}
+[1.281786] (bag_identify) StderrLine: {'line': b'Traceback (most recent call last):\n'}
+[1.281840] (bag_identify) StderrLine: {'line': b'  File "/home/zhongxiaye/bag_ros2/src/bag_identify/setup.py", line 5, in <module>\n'}
+[1.281894] (bag_identify) StderrLine: {'line': b'    setup(\n'}
+[1.281948] (bag_identify) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/setuptools/__init__.py", line 153, in setup\n'}
+[1.282395] (bag_identify) StderrLine: {'line': b'    return distutils.core.setup(**attrs)\n'}
+[1.282637] (bag_identify) StderrLine: {'line': b'  File "/usr/lib/python3.10/distutils/core.py", line 148, in setup\n'}
+[1.283645] (bag_identify) StderrLine: {'line': b'    dist.run_commands()\n'}
+[1.283751] (bag_identify) StderrLine: {'line': b'  File "/usr/lib/python3.10/distutils/dist.py", line 966, in run_commands\n'}
+[1.290290] (bag_identify) StderrLine: {'line': b'    self.run_command(cmd)\n'}
+[1.290439] (bag_identify) StderrLine: {'line': b'  File "/usr/lib/python3.10/distutils/dist.py", line 984, in run_command\n'}
+[1.290512] (bag_identify) StderrLine: {'line': b'    cmd_obj.ensure_finalized()\n'}
+[1.290604] (bag_identify) StderrLine: {'line': b'  File "/usr/lib/python3.10/distutils/cmd.py", line 107, in ensure_finalized\n'}
+[1.292367] (bag_identify) StderrLine: {'line': b'    self.finalize_options()\n'}
+[1.292506] (bag_identify) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/setuptools/command/install.py", line 45, in finalize_options\n'}
+[1.293133] (bag_identify) StderrLine: {'line': b'    orig.install.finalize_options(self)\n'}
+[1.293300] (bag_identify) StderrLine: {'line': b'  File "/usr/lib/python3.10/distutils/command/install.py", line 377, in finalize_options\n'}
+[1.296076] (bag_identify) StderrLine: {'line': b'    self.expand_dirs()\n'}
+[1.296246] (bag_identify) StderrLine: {'line': b'  File "/usr/lib/python3.10/distutils/command/install.py", line 553, in expand_dirs\n'}
+[1.297383] (bag_identify) StderrLine: {'line': b"    self._expand_attrs(['install_purelib', 'install_platlib',\n"}
+[1.297553] (bag_identify) StderrLine: {'line': b'  File "/usr/lib/python3.10/distutils/command/install.py", line 543, in _expand_attrs\n'}
+[1.297633] (bag_identify) StderrLine: {'line': b'    val = subst_vars(val, self.config_vars)\n'}
+[1.297728] (bag_identify) StderrLine: {'line': b'  File "/usr/lib/python3.10/distutils/util.py", line 208, in subst_vars\n'}
+[1.297793] (bag_identify) StderrLine: {'line': b'    raise ValueError("invalid variable \'$%s\'" % var)\n'}
+[1.297855] (bag_identify) StderrLine: {'line': b"ValueError: invalid variable '$'env''\n"}
+[1.334665] (bag_identify) CommandEnded: {'returncode': 1}
+[1.335479] (bag_identify) JobEnded: {'identifier': 'bag_identify', 'rc': 1}
+[1.336971] (-) EventReactorShutdown: {}

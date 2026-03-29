@@ -1,0 +1,24 @@
+[0.707s] Invoking command in '/home/zhongxiaye/bag_ros2/src/bag_identify': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/zhongxiaye/bag_ros2/build/bag_identify/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/zhongxiaye/bag_ros2/install/bag_identify/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bag_identify build --build-base /home/zhongxiaye/bag_ros2/build/bag_identify/build install --record /home/zhongxiaye/bag_ros2/build/bag_identify/install.log --single-version-externally-managed install_data
+[1.001s] running egg_info
+[1.001s] writing ../../build/bag_identify/bag_identify.egg-info/PKG-INFO
+[1.001s] writing dependency_links to ../../build/bag_identify/bag_identify.egg-info/dependency_links.txt
+[1.001s] writing entry points to ../../build/bag_identify/bag_identify.egg-info/entry_points.txt
+[1.001s] writing requirements to ../../build/bag_identify/bag_identify.egg-info/requires.txt
+[1.001s] writing top-level names to ../../build/bag_identify/bag_identify.egg-info/top_level.txt
+[1.003s] reading manifest file '../../build/bag_identify/bag_identify.egg-info/SOURCES.txt'
+[1.003s] writing manifest file '../../build/bag_identify/bag_identify.egg-info/SOURCES.txt'
+[1.003s] running build
+[1.003s] running build_py
+[1.003s] running install
+[1.004s] running install_lib
+[1.004s] creating /home/zhongxiaye/bag_ros2/install/bag_identify/lib/python3.10/site-packages/bag_identify
+[1.005s] copying /home/zhongxiaye/bag_ros2/build/bag_identify/build/lib/bag_identify/__init__.py -> /home/zhongxiaye/bag_ros2/install/bag_identify/lib/python3.10/site-packages/bag_identify
+[1.005s] copying /home/zhongxiaye/bag_ros2/build/bag_identify/build/lib/bag_identify/bag_identify_node.py -> /home/zhongxiaye/bag_ros2/install/bag_identify/lib/python3.10/site-packages/bag_identify
+[1.005s] byte-compiling /home/zhongxiaye/bag_ros2/install/bag_identify/lib/python3.10/site-packages/bag_identify/__init__.py to __init__.cpython-310.pyc
+[1.100s] byte-compiling /home/zhongxiaye/bag_ros2/install/bag_identify/lib/python3.10/site-packages/bag_identify/bag_identify_node.py to bag_identify_node.cpython-310.pyc
+[1.100s] running install_data
+[1.100s] creating /home/zhongxiaye/bag_ros2/install/bag_identify/share/ament_index
+[1.100s] creating /home/zhongxiaye/bag_ros2/install/bag_identify/share/ament_index/resource_index
+[1.100s] creating /home/zhongxiaye/bag_ros2/install/bag_identify/share/ament_index/resource_index/packages
+[1.100s] error: can't copy 'resource/bag_identify': doesn't exist or not a regular file
+[1.116s] Invoked command in '/home/zhongxiaye/bag_ros2/src/bag_identify' returned '1': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/zhongxiaye/bag_ros2/build/bag_identify/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/zhongxiaye/bag_ros2/install/bag_identify/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bag_identify build --build-base /home/zhongxiaye/bag_ros2/build/bag_identify/build install --record /home/zhongxiaye/bag_ros2/build/bag_identify/install.log --single-version-externally-managed install_data
